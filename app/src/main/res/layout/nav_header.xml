@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="180dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#81C784">
+
+    <ImageView
+        android:id="@+id/headerImage"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/nature_image"
+        android:scaleType="centerCrop"
+        android:contentDescription="App Header Image" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Nature Explorer"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
